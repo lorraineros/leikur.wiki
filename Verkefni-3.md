@@ -2,7 +2,7 @@
 
 * Guðrún: https://clockify.me/shared/5fa008a7b805cc2d41a7cb08
 * Anh:
-* Lorraine:
+* Lorraine: https://clockify.me/shared/5fa061e8ea6de8282e426812
 
 ## Video
 Coming soon...
