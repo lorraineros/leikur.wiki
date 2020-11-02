@@ -1,6 +1,6 @@
 ## Clockify
 
-* Guðrún: https://clockify.me/shared/5fa008a7b805cc2d41a7cb08
+* Guðrún: https://clockify.me/shared/5fa098dcea6de8282e426837
 * Anh: https://clockify.me/shared/5fa08504ea6de8282e42682b
 * Lorraine: https://clockify.me/shared/5fa061e8ea6de8282e426812
 
