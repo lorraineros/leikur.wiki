@@ -1,3 +1,5 @@
+## Scripts
+* https://github.com/lorraineros/leikur/tree/master/Scripts
 ## Clockify
 
 * Guðrún: https://clockify.me/shared/5fa098dcea6de8282e426837
