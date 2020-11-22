@@ -4,3 +4,4 @@
 * [Releases](https://github.com/lorraineros/leikur/releases)
 * [Codes](https://github.com/lorraineros/)
 * [Verkefni 3](https://github.com/lorraineros/leikur/wiki/Verkefni-3)
+* [Verkefni 4](https://github.com/lorraineros/leikur/wiki/Verkefni-4)
