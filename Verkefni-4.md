@@ -1,5 +1,9 @@
 ## Scripts
 * https://github.com/lorraineros/leikur/tree/master/Scripts
+
+## Release
+* https://github.com/lorraineros/leikur/releases
+
 ## Clockify
 
 * Guðrún: https://clockify.me/shared/5fbba7922bc1cb18627b6329
@@ -8,5 +12,3 @@
 
 ## Video
 * video: https://youtu.be/IMmH6Ck-JPg
-
-## Tutorial
