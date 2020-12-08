@@ -12,3 +12,6 @@
 
 ## Video
 * video: 
+
+## Samantekt
+* Ætluðum að hafa 3 levels en það var allt of mikið að gera, þannig við gerðum ein stór level í staðinn. 
