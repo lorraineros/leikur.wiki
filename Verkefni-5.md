@@ -8,7 +8,7 @@
 
 * Guðrún:
 * Anh: 
-* Lorraine: 
+* Lorraine: https://clockify.me/shared/5fcec74f76d8dd5e7dbc1687
 
 ## Video
 * video: 
