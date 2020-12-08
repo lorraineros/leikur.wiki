@@ -9,7 +9,7 @@
 
 ## Clockify
 
-* Guðrún:
+* Guðrún: https://clockify.me/shared/5fced63158c3285b1a06ba67
 * Anh: 
 * Lorraine: https://clockify.me/shared/5fcec74f76d8dd5e7dbc1687
 
