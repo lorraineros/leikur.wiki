@@ -1,5 +1,5 @@
-## Scripts
-* https://github.com/lorraineros/leikur/tree/master/Scripts
+## Codes
+* https://github.com/lorraineros/leikur
 
 ## Release
 * https://github.com/lorraineros/leikur/releases
