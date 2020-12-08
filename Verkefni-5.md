@@ -4,6 +4,9 @@
 ## Release
 * https://github.com/lorraineros/leikur/releases
 
+## Milestone
+* https://github.com/lorraineros/leikur/issues?q=is%3Aissue+milestone%3A%22verkefni+5%22+is%3Aopen
+
 ## Clockify
 
 * Guðrún:
